@@ -4,8 +4,8 @@
 This list gets free public proxies that are updated from time to time.  
 I collected them from the Internet for easy access. Remember, I'm not in charge of these proxies.
 
-Last Updated: `Monday 07-12-2026 18:12:20 UTC`  
-Total Proxies: `5892`  
+Last Updated: `Tuesday 08-12-2026 06:57:24 UTC`  
+Total Proxies: `5885`  
 
 ## DOWNLOAD
 
